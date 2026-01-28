@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', sans-serif;
+            padding: 40px;
+        }
+
+        #text {
+            font-size: 25px;
+            color: rgb(138, 3, 86);
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 15px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <p id="text">Click the button to change my style!</p>
+    <button onclick="changeStyle()">Change Style</button>
+
+    <script>
+        function changeStyle() {
+            let paragraph = document.getElementById("text");
+
+            paragraph.style.color = "purple";
+            paragraph.style.backgroundColor = "pink";
+            paragraph.style.padding = "10px";
+            paragraph.style.borderRadius = "8px";
+        }
+    </script>
+
+</body>
+</html>
